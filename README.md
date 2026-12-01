@@ -52,8 +52,8 @@ Sistem ini mengelola siklus perencanaan dan pelaksanaan kegiatan di bawah naunga
      $host = 'localhost';
      $port = '2427';
      $dbname = 'bemkmipb';
-     $user = 'postgres';
-     $password = 'Rajaqueen04';
+     $user = 'postgres/user kalian';
+     $password = 'password kalian';
      ```
 
 3. **Menjalankan Web Server:**
