@@ -28,15 +28,16 @@ $currentUri = $_SERVER['REQUEST_URI'] ?? '/';
     <?php require_once __DIR__ . '/navbar.php'; ?>
 
     <div class="flex-1 min-w-0 flex flex-col min-h-screen">
-        <!-- Header Ringkas Khusus Mobile -->
-        <div class="md:hidden bg-slate-900 text-white px-4 py-3 flex items-center justify-between border-b border-slate-800 sticky top-0 z-40">
+        <div
+            class="md:hidden bg-slate-900 text-white px-4 py-3 flex items-center justify-between border-b border-slate-800 sticky top-0 z-40">
             <div class="flex items-center gap-2.5">
                 <div class="w-7 h-7 rounded bg-blue-700 flex items-center justify-center font-bold text-white text-xs">
                     IPB
                 </div>
                 <div class="font-bold text-xs">BEM KM IPB</div>
             </div>
-            <button id="btn-toggle-sidebar" type="button" class="text-slate-300 hover:text-white p-1 rounded focus:outline-none">
+            <button id="btn-toggle-sidebar" type="button"
+                class="text-slate-300 hover:text-white p-1 rounded focus:outline-none">
                 <i class="bi bi-list text-xl"></i>
             </button>
         </div>
