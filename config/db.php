@@ -2,8 +2,8 @@
 $host = 'localhost';
 $port = '2427';
 $dbname = 'bemkmipb';
-$user = 'postgres';
-$password = 'Rajaqueen04';
+$user = 'postgres/user kalian';
+$password = 'Password Kalian';
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 
